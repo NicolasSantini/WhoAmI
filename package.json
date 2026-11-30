@@ -28,7 +28,7 @@
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "eslint": "10.15.0",
-    "eslint-plugin-astro": "3.2.1",
+    "eslint-plugin-astro": "3.2.2",
     "fast-xml-parser": "5.12.1",
     "fit-file-parser": "6.2.10",
     "prettier": "3.10.1",
@@ -36,7 +36,7 @@
     "sharp": "0.35.5",
     "tesseract.js": "7.0.0",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.73.0",
+    "typescript-eslint": "8.74.0",
     "yaml": "2.9.1"
   }
 }
